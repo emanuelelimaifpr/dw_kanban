@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quadro Kanban</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="container1">
+         <div class="titulo">
+            <h1 class="roboto-titulo">Organize sua rotina com o Kanban</h1>
+
+        </div>
+    </header>
+
+    
+    
+        <div class="container2">
+            <div class="cartao a">
+            <h2>A fazer  <span id="contador_a_realizar">0</span></h2>
+           
+        <div id="tarefas_a_realizar" class="lista_tarefas"></div>
+        </div>
+
+        <div class="cartao b">
+            <h2>Em andamento <span id="contador_em_andamento">0</span></h2>
+            <div id="tarefas_em_andamento" class="lista_tarefas"></div>
+        </div>
+
+        <div class="cartao c">
+            <h2>Concluídas <span id="contador_concluido">0</span></h2>
+            <div id="tarefas_concluidas" class="lista_tarefas"></div>
+        </div>
+
+    </div>
+
+        <div class="container3">
+            <div class="formulario">
+            <form id="formcadastro">
+                <label for="titulo">Título:</label> 
+                <input type="text" id="titulo" required><br>
+                <label for="descricao">Descrição:</label>
+                <input type="text" id="descricao" required><br>
+                <label for="prioridade">Prioridade:</label>
+                <select id="prioridade" name="prioridade">
+                    <option value="Alta">Alta</option>
+                    <option value="Média">Média</option>
+                    <option value="Baixa">Baixa</option>
+                </select>
+                <label for="data">Prazo de conclusão:</label>
+                <input type="date" id="data" required><br>
+               <button type="submit" id="botao_cadastrar">Cadastrar</button>
+            </form>
+            </div>
+            <div class="grafico">
+                 <canvas id="meuGrafico"></canvas>
+            </div>
+        
+        </div>
+
+
+
+
+
+
+    <footer class="container4">
+        <div>
+            <h4> Emanuele - 2026 - BES </h3>
+        </div>
+
+    </footer>
+
+   
+
+    <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.6/Sortable.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.6.2/chart.umd.min.js"></script>
+    <script type="text/javascript" src="js/script.js"></script>
+</body>
+</html>
